@@ -1,5 +1,22 @@
-*.log
 logs/*
-!rare_critical_logs.log
+
+#Игнорировать виртуальное окружение
+.venv/
+venv/
+
+#Кэш и временные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+
+# IDE-шные файлы
+.vscode/
+.idea/
+
+#Операционная система
+.DS_Store
+Thumbs.db
 
 
